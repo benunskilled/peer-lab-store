@@ -20,7 +20,7 @@ refresh.
 
 ## What the workflows do on a tag
 
-Both application repositories work the same way:
+Bitcoin Lab and Peer Map work the same way (Peer Lab: see its step 4 below):
 
 - **Build and publish multi-arch image** (`release.yml`) triggers on `v*.*.*`.
 - Its first job calls the whole **Tests** workflow (`ci.yml`) and the publish job
@@ -46,8 +46,12 @@ Like Bitcoin Lab: one image, `package.json` holds the version. In `peer-lab`:
    `CHANGELOG.md`, in one PR. The release workflow stops if the tag and those
    versions differ.
 3. Pull `main`, **check `git log -1`**, then `git tag vX.Y.Z` and push the tag.
-4. Wait for **Build and publish multi-arch image**. It smoke-tests the pushed
-   image and prints `ghcr.io/benunskilled/peer-lab:X.Y.Z@sha256:<digest>`.
+4. Wait for **Release**. It pushes `:X.Y.Z-candidate`, smoke-tests both
+   architectures on that digest, then tags the same digest `:X.Y.Z`. No
+   `:latest`. It prints `ghcr.io/benunskilled/peer-lab:X.Y.Z@sha256:<digest>`.
+   A red check before the promote step means only the candidate tag exists.
+   If the promote step itself is red, check whether `:X.Y.Z` exists and points
+   to the tested digest the log printed first.
    Verify the digest (below) and the provenance:
    `gh attestation verify oci://<that reference> --owner benunskilled`.
 
