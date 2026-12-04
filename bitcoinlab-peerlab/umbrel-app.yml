@@ -2,7 +2,7 @@ manifestVersion: 1
 id: bitcoinlab-peerlab
 category: bitcoin
 name: Peer Lab
-version: "1.1.0"
+version: "1.2.0"
 tagline: Who your node talks to, and who brings it blocks first
 description: >-
   Your node talks to strangers all day. Each one says what software it runs, but is it telling the truth? Peer Lab takes a closer look: what a peer offers, whether it wants your transactions, which chain it is on. A normal node, a wallet, a crawler, or a spy in disguise? The map shows where they are and who hosts them.
@@ -16,7 +16,7 @@ description: >-
 
   IP geolocation and network data by DB-IP (https://db-ip.com), licensed CC BY 4.0. Map data from Natural Earth.
 releaseNotes: >-
-  Make Stratum Race fun again: pick from 128 public pools around the world, solo and shared, and race up to 20 at once. The list opens on the pools you race, with search and a country filter for the rest. The block card shows the race pool by pool as jobs come in. Untick a pool and its numbers stay for when you tick it again – only Reset pool history under Data deletes them. Slot Fill gets an Auto pill with every address it can use, and labels say how sure they are.
+  Not sure which pool is fastest from your node? Find your fastest pool tries nearly 200 public pools from your own connection, 15 at a time, then lets the fastest 15 race again. A full run takes about a day. When it is done, it tells you whether a higher blockmintxfee would pay off for the pool app on this Umbrel. The block view shows when a pool's first job had no transactions yet, and the app asks Bitcoin Core less often.
 developer: benunskilled
 website: https://github.com/benunskilled/peer-lab
 dependencies:
