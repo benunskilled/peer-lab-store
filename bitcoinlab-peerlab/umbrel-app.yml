@@ -11,12 +11,12 @@ description: >-
   Every new block reaches your node through one of these peers. Peer Lab notes for every block who was first, and each peer carries its count, like 43 of 1,693 blocks. Open a peer to see everything else: its traffic, what it announced, and the buttons to keep it or let it go.
 
 
-  Core has eight manual slots it never fills on its own. Slot Fill uses them for spread: other regions, other providers. Stratum Race times how fast your own pool turns a new block into fresh work, next to public pools. Both are off by default. Peer Lab never touches bitcoin.conf, wallets or keys, and no peer address goes to any outside service.
+  Core has eight manual slots it never fills on its own. Slot Fill uses them for spread: other regions, other providers. Stratum Race times how fast your own pool turns a new block into fresh work, next to public pools. Both are off by default. Stratum Race reaches pools directly, not over Tor: each pool sees your public IP address. Peer Lab never touches bitcoin.conf, wallets or keys, and no peer address goes to any outside service.
 
 
   IP geolocation and network data by DB-IP (https://db-ip.com), licensed CC BY 4.0. Map data from Natural Earth.
 releaseNotes: >-
-  Not sure which pool is fastest from your node? Find your fastest pool tries nearly 200 public pools from your own connection, 15 at a time, then lets the fastest 15 race again. A full run takes about a day. When it is done, it tells you whether a higher blockmintxfee would pay off for the pool app on this Umbrel. The block view shows when a pool's first job had no transactions yet, and the app asks Bitcoin Core less often.
+  Not sure which pool is fastest from your node? Find your fastest pool tries nearly 200 public pools from your own connection, 15 at a time, then lets the fastest 15 race again. A full run takes about a day. Once Peer Lab has about 50 blocks of measurements, it tells you whether a higher blockmintxfee would pay off for the pool app on this Umbrel. The block view shows when a pool's first job had no transactions yet, and the app asks Bitcoin Core less often.
 developer: benunskilled
 website: https://github.com/benunskilled/peer-lab
 dependencies:
