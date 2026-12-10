@@ -1,6 +1,6 @@
 # Release checklist
 
-For Peer Lab, Bitcoin Lab and Peer Map. At most one release per app and week, on Mondays; sooner only if the app is broken,
+For Peer Lab. At most one release a week, on Mondays; sooner only if the app is broken,
 data is at risk or there is a security issue. Copy this list into the store PR of the release and tick every line.
 A line that cannot be ticked stops the release.
 
@@ -20,7 +20,7 @@ A line that cannot be ticked stops the release.
 
 ## Release
 
-- [ ] Version bump merged by PR (Bitcoin Lab: `package.json` + `package-lock.json`); `git log -1` on `main` is that commit.
+- [ ] Version bump merged by PR (`app/package.json` + `app/package-lock.json`); `git log -1` on `main` is that commit.
 - [ ] Tag pushed; **Build and publish multi-arch image** workflow green, smoke test included.
 - [ ] Provenance checks out: `gh attestation verify oci://ghcr.io/benunskilled/<image>:X.Y.Z --owner benunskilled`.
 - [ ] Store PR: image line(s) with the printed reference, `version:`, `releaseNotes:`; **Check apps** green; merged.
