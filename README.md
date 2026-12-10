@@ -30,4 +30,4 @@ For packaging and publishing instructions, see [RELEASING.md](RELEASING.md).
 
 ## Older apps
 
-[Bitcoin Lab](https://github.com/benunskilled/bitcoin-lab) and [Peer Map](https://github.com/benunskilled/peer-map) are still in this store but no longer updated; Peer Lab replaces both. To switch, turn off Bitcoin Lab's Slot Fill, install Peer Lab, then uninstall both.
+Bitcoin Lab and Peer Map were retired in December 2026; Peer Lab replaces both. If you still have one installed, it keeps running but gets no more updates. To switch, turn off Bitcoin Lab's Slot Fill, install Peer Lab, then uninstall both.
