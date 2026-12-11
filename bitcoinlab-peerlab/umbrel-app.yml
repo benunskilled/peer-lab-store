@@ -2,7 +2,7 @@ manifestVersion: 1
 id: bitcoinlab-peerlab
 category: bitcoin
 name: Peer Lab
-version: "1.3.0"
+version: "1.4.0"
 tagline: Who your node talks to, and who brings it blocks first
 description: >-
   Your node talks to strangers all day. Each one says what software it runs, but is it telling the truth? Peer Lab takes a closer look: what a peer offers, whether it wants your transactions, which chain it is on. A normal node, a wallet, a crawler, or a spy in disguise? The map shows where they are and who hosts them.
@@ -16,7 +16,7 @@ description: >-
 
   IP geolocation and network data by DB-IP (https://db-ip.com), licensed CC BY 4.0. Map data from Natural Earth.
 releaseNotes: >-
-  After a pools test, "Use the top 5" puts the fastest pools into your race in place of the public pools you raced before. Until you press it, your earlier pools race again as soon as the test ends. The ranking is a full table, counts only the blocks a pool answered, and marks pools that mostly send an empty job first. The block view explains when a larger blockreconstructionextratxn helps. Peer data is now readable only through Umbrel or with the app's own token, and the app uses less memory.
+  More programs are named, the traffic card shows how many nodes synced from yours, pools that also offer Stratum V2 are tagged, and pool nodes have a filter of their own. After a pools test you can switch between the fastest five and the fastest five without pools that mostly send an empty job first; the final always measures enough of both head to head, and "Use the top 5" takes the five shown. Peer Lab also has a new look that uses the room of a wide screen.
 developer: benunskilled
 website: https://github.com/benunskilled/peer-lab
 dependencies:
