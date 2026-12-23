@@ -3,8 +3,7 @@
 Every release goes through [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md); this file explains the steps in detail.
 
 [`peer-lab`](https://github.com/benunskilled/peer-lab) holds Peer Lab and publishes
-its image; this repository tells Umbrel how to install it. Bitcoin Lab and Peer
-Map, which Peer Lab replaced, were retired in December 2026.
+its image; this repository tells Umbrel how to install it.
 
 **The `version:` in `umbrel-app.yml` always equals the version the
 application was built with**, the one in its `package.json`. Umbrel shows that
