@@ -2,7 +2,7 @@ manifestVersion: 1
 id: bitcoinlab-peerlab
 category: bitcoin
 name: Peer Lab
-version: "1.5.0"
+version: "1.6.0"
 tagline: Who your node talks to, and who brings it blocks first
 description: >-
   Your node talks to strangers all day. Each one says what software it runs, but is it telling the truth? Peer Lab takes a closer look: what a peer offers, whether it wants your transactions, which chain it is on. A normal node, a wallet, a crawler, or a spy in disguise? The map shows where they are and who hosts them.
@@ -16,7 +16,7 @@ description: >-
 
   IP geolocation and network data by DB-IP (https://db-ip.com), licensed CC BY 4.0. Map data from Natural Earth.
 releaseNotes: >-
-  A new card shows what your node does for the network. The blockmintxfee advice is more careful, the pools test runs in even groups, and CKPool's German and French servers race on their own. The page stays still while new data comes in.
+  Find your fastest pool now keeps its result in a card of its own, and your race is back as soon as the test is done. The block route shows when your pool gets its job from Bitcoin Core over IPC. Slot Fill pauses while your internet is away. The page loads faster and the database takes less space.
 developer: benunskilled
 website: https://github.com/benunskilled/peer-lab
 dependencies:
