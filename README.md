@@ -27,7 +27,3 @@ This repository contains the Umbrel packaging. Code and documentation live in
 [Peer Lab](https://github.com/benunskilled/peer-lab) · [Issues](https://github.com/benunskilled/peer-lab/issues) · [Security](https://github.com/benunskilled/peer-lab/blob/main/SECURITY.md)
 
 For packaging and publishing instructions, see [RELEASING.md](RELEASING.md).
-
-## Older apps
-
-Bitcoin Lab and Peer Map were retired in December 2026; Peer Lab replaces both. If you still have one installed, it keeps running but gets no more updates. To switch, uninstall Bitcoin Lab and Peer Map, then install Peer Lab.
